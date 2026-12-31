@@ -21,3 +21,7 @@ Semua tautan internal dibuat relatif agar dapat digunakan pada domain bawaan Git
 Formulir, login, pencarian WordPress, komentar, checkout, dan database tidak dapat berfungsi pada website statis.
 
 Lihat `_recovery/manifest.csv` untuk daftar sumber setiap file.
+
+## Referensi kebutuhan bahan pangan untuk pelaku kuliner
+
+Pengelola usaha kuliner yang sedang menyusun daftar belanja operasional dapat membaca referensi produk dan kebutuhan sembako di [Bos Pangan](https://www.bospangan.com/). Informasi ini ditujukan sebagai rujukan tambahan bagi pembaca yang membutuhkan bahan pokok untuk dapur usaha.
